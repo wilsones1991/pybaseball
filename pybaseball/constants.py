@@ -17,7 +17,7 @@ def get_soup_pf(season, handed=False):
 
 def get_table(soup):
     tables = soup.find_all('table')
-    table = tables[3]
+    table = tables[8]  # The 9th table contains the data we want
     data = []
     # pull heading names from the fangraphs tables
     headings = [row.text.strip() for row in table.find_all('th')]
